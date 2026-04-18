@@ -1,0 +1,10 @@
+streamlit
+pandas
+scikit-learn
+joblib
+folium
+geopy
+osmnx
+networkx
+matplotlib
+
